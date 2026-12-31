@@ -23,28 +23,28 @@ Gradario began as a spreadsheet. It is now a native app that holds four years of
 
 <table align="center">
   <tr>
-    <td align="center" valign="top">
+    <td align="center" valign="top" width="25%">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/home-dark.png">
   <img src="docs/screenshots/home-light.png" width="220" alt="Home screen with a Hell Week warning of 40% total weight across 3 tasks, a CGPA of 3.258, today's classes and the Closest Jump card">
 </picture>
 <br><b>Home</b>
     </td>
-    <td align="center" valign="top">
+    <td align="center" valign="top" width="25%">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/course-dark.png">
   <img src="docs/screenshots/course-light.png" width="220" alt="Course page at 92.8%, showing an average of 95.80% is needed on the remaining 75% for a 4.0">
 </picture>
 <br><b>Grade target</b>
     </td>
-    <td align="center" valign="top">
+    <td align="center" valign="top" width="25%">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/grades-dark.png">
   <img src="docs/screenshots/grades-light.png" width="220" alt="Grades screen with a CGPA of 3.258, 31 of 169 units, and the average needed for each Latin honor">
 </picture>
 <br><b>GPA and honors</b>
     </td>
-    <td align="center" valign="top">
+    <td align="center" valign="top" width="25%">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/ripple-dark.png">
   <img src="docs/screenshots/ripple-light.png" width="220" alt="Edit course screen warning that moving THSSEC1 to Y4 T2 affects THSSEC2 and PRCTSEC">
@@ -60,19 +60,19 @@ Gradario began as a spreadsheet. It is now a native app that holds four years of
 
 <table align="center">
   <tr>
-    <td align="center" valign="top">
+    <td align="center" valign="top" width="25%">
 <img src="docs/screenshots/tasks-light.png" width="220" alt="Tasks filtered to the three due in the next 5 days, with a note that 2 more are not shown">
 <br><b>Hell Week tasks</b>
     </td>
-    <td align="center" valign="top">
+    <td align="center" valign="top" width="25%">
 <img src="docs/screenshots/simulate-light.png" width="220" alt="Simulator with best, expected and worst grades per course, and a term GPA between 2.118 and 3.529">
 <br><b>Simulate Term Release</b>
     </td>
-    <td align="center" valign="top">
+    <td align="center" valign="top" width="25%">
 <img src="docs/screenshots/receipt-light.png" width="220" alt="A finished term with its final grades and an attached official grade screenshot">
 <br><b>Grade screenshot</b>
     </td>
-    <td align="center" valign="top">
+    <td align="center" valign="top" width="25%">
 <img src="docs/screenshots/backup-light.png" width="220" alt="Backup and Restore section with the last snapshot time, Back Up Now and Restore from Snapshot">
 <br><b>Backup &amp; Restore</b>
     </td>
@@ -94,7 +94,7 @@ Every grade, name, room and deadline in these pictures is invented.
 | **Grade target** | What average do I need on what's left to get a 4.0, 3.5 or 3.0 in this course? |
 | **Closest Jump** | Which course is nearest to its next grade, so an hour of study counts most? |
 | **Hell Week banner** | Is too much graded work due close together? It shows up from 20% combined weight or two major tasks, and stays hidden in a normal week. |
-| **Simulate Term Release** | If my grades come out like this, what happens to my GPA, Dean's List and Latin honors? |
+| **Simulate Term Release** | If my grades come out like this, what happens to my GPA and Dean's List? |
 | **Watchlist** | Which single grade could cost me honors? |
 
 ### Until graduation
@@ -148,20 +148,20 @@ Screens never calculate a grade themselves. They ask a small set of engines that
 
 ```mermaid
 flowchart LR
-    UI[Home, Tasks, Courses, Grades] --> G[Grade engines<br>GPA, targets, honors]
-    UI --> P[Planning engines<br>Hell Week, prerequisites]
-    UI --> T[Term service<br>finish, move, retake]
-    G --> D[(SwiftData<br>on your iPhone)]
+    A["Screens<br>Home, Tasks, Courses, Grades"] --> G["Grade engines<br>GPA, targets, honors"]
+    A --> P["Planning engines<br>Hell Week, prerequisites"]
+    A --> T["Term service<br>finish, move, retake"]
+    G --> D[("SwiftData<br>on your iPhone")]
     P --> D
     T --> D
-    D --> S[Snapshots<br>and restore]
-    S --> F[A folder you choose,<br>such as iCloud Drive]
+    D --> S["Snapshots<br>and restore"]
+    S --> F["Folder you choose<br>such as iCloud Drive"]
 
     classDef green fill:#0B6B47,stroke:#074A31,color:#fff
     classDef amber fill:#F2B33D,stroke:#B57F16,color:#1C1C1E
-    classDef dark fill:#1C1C1E,stroke:#000,color:#fff
+    classDef ink fill:#1C1C1E,stroke:#6E6E73,color:#fff
     classDef blue fill:#2F6FDE,stroke:#1D4A9A,color:#fff
-    class UI dark
+    class A ink
     class G,P,T green
     class D amber
     class S,F blue
