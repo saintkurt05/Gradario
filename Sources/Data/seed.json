@@ -1,0 +1,1885 @@
+{
+ "activeTerm": "Y1 T2",
+ "terms": [
+  {
+   "code": "Y1 T1",
+   "courses": [
+    {
+     "code": "CCPROG1",
+     "aliases": "",
+     "units": 3.0,
+     "inGPA": true,
+     "grade": "3.5",
+     "status": "Final",
+     "instructor": "",
+     "section": "",
+     "rooms": "",
+     "email": "",
+     "consultationTime": "",
+     "syllabusURL": "",
+     "zoomURL": "",
+     "syllabusNote": "",
+     "components": [],
+     "cutoffs": [],
+     "slots": []
+    },
+    {
+     "code": "MTH101A",
+     "aliases": "",
+     "units": 5.0,
+     "inGPA": true,
+     "grade": "2.5",
+     "status": "Final",
+     "instructor": "",
+     "section": "",
+     "rooms": "",
+     "email": "",
+     "consultationTime": "",
+     "syllabusURL": "",
+     "zoomURL": "",
+     "syllabusNote": "",
+     "components": [],
+     "cutoffs": [],
+     "slots": []
+    },
+    {
+     "code": "CCICOMP",
+     "aliases": "",
+     "units": 3.0,
+     "inGPA": true,
+     "grade": "3.5",
+     "status": "Final",
+     "instructor": "",
+     "section": "",
+     "rooms": "",
+     "email": "",
+     "consultationTime": "",
+     "syllabusURL": "",
+     "zoomURL": "",
+     "syllabusNote": "",
+     "components": [],
+     "cutoffs": [],
+     "slots": []
+    },
+    {
+     "code": "GEARTAP",
+     "aliases": "",
+     "units": 3.0,
+     "inGPA": true,
+     "grade": "3.0",
+     "status": "Final",
+     "instructor": "",
+     "section": "",
+     "rooms": "",
+     "email": "",
+     "consultationTime": "",
+     "syllabusURL": "",
+     "zoomURL": "",
+     "syllabusNote": "",
+     "components": [],
+     "cutoffs": [],
+     "slots": []
+    },
+    {
+     "code": "NSTP101",
+     "aliases": "",
+     "units": 0.0,
+     "inGPA": false,
+     "grade": "P",
+     "status": "Final",
+     "instructor": "",
+     "section": "",
+     "rooms": "",
+     "email": "",
+     "consultationTime": "",
+     "syllabusURL": "",
+     "zoomURL": "",
+     "syllabusNote": "",
+     "components": [],
+     "cutoffs": [],
+     "slots": []
+    }
+   ]
+  },
+  {
+   "code": "Y1 T2",
+   "courses": [
+    {
+     "code": "STT101A",
+     "aliases": "",
+     "units": 3.0,
+     "inGPA": true,
+     "grade": "3.5",
+     "status": "Provisional",
+     "instructor": "Maya Santos",
+     "section": "X11",
+     "rooms": "A204 (Mon) / Online (Thu)",
+     "email": "maya.santos@example.edu",
+     "consultationTime": "",
+     "syllabusURL": "",
+     "zoomURL": "",
+     "syllabusNote": "Sample weights and cutoffs. Check them against your own syllabus.",
+     "components": [
+      {
+       "name": "Quizzes",
+       "weight": 0.6,
+       "expectedItems": null
+      },
+      {
+       "name": "Class Participation",
+       "weight": 0.2,
+       "expectedItems": null
+      },
+      {
+       "name": "Final Project",
+       "weight": 0.2,
+       "expectedItems": null
+      }
+     ],
+     "cutoffs": [
+      {
+       "grade": 4.0,
+       "minimum": 0.95
+      },
+      {
+       "grade": 3.5,
+       "minimum": 0.89
+      },
+      {
+       "grade": 3.0,
+       "minimum": 0.83
+      },
+      {
+       "grade": 2.5,
+       "minimum": 0.78
+      },
+      {
+       "grade": 2.0,
+       "minimum": 0.72
+      },
+      {
+       "grade": 1.5,
+       "minimum": 0.66
+      },
+      {
+       "grade": 1.0,
+       "minimum": 0.6
+      },
+      {
+       "grade": 0.0,
+       "minimum": 0.0
+      }
+     ],
+     "slots": [
+      {
+       "weekday": 2,
+       "start": 555,
+       "end": 645,
+       "mode": "Face-to-Face",
+       "room": "A204",
+       "professor": "Maya Santos",
+       "notes": ""
+      },
+      {
+       "weekday": 5,
+       "start": 555,
+       "end": 645,
+       "mode": "Online",
+       "room": "",
+       "professor": "Maya Santos",
+       "notes": ""
+      }
+     ]
+    },
+    {
+     "code": "SCPROG1",
+     "aliases": "",
+     "units": 3.0,
+     "inGPA": true,
+     "grade": "4.0",
+     "status": "Provisional",
+     "instructor": "Theo Ramirez",
+     "section": "X12",
+     "rooms": "Online (Tue) / B310 (Fri)",
+     "email": "theo.ramirez@example.edu",
+     "consultationTime": "Wed 1:00 to 2:00 PM",
+     "syllabusURL": "",
+     "zoomURL": "",
+     "syllabusNote": "",
+     "components": [],
+     "cutoffs": [
+      {
+       "grade": 4.0,
+       "minimum": 0.97
+      },
+      {
+       "grade": 3.5,
+       "minimum": 0.94
+      },
+      {
+       "grade": 3.0,
+       "minimum": 0.91
+      },
+      {
+       "grade": 2.5,
+       "minimum": 0.87
+      },
+      {
+       "grade": 2.0,
+       "minimum": 0.83
+      },
+      {
+       "grade": 1.5,
+       "minimum": 0.79
+      },
+      {
+       "grade": 1.0,
+       "minimum": 0.75
+      },
+      {
+       "grade": 0.0,
+       "minimum": 0.0
+      }
+     ],
+     "slots": [
+      {
+       "weekday": 3,
+       "start": 765,
+       "end": 855,
+       "mode": "Online",
+       "room": "",
+       "professor": "Theo Ramirez",
+       "notes": ""
+      },
+      {
+       "weekday": 6,
+       "start": 765,
+       "end": 855,
+       "mode": "Face-to-Face",
+       "room": "B310",
+       "professor": "Theo Ramirez",
+       "notes": ""
+      }
+     ]
+    },
+    {
+     "code": "SCORARC",
+     "aliases": "",
+     "units": 3.0,
+     "inGPA": true,
+     "grade": "3.0",
+     "status": "Provisional",
+     "instructor": "Lena Cruz",
+     "section": "X13",
+     "rooms": "C105 (Mon) / Online (Thu)",
+     "email": "lena.cruz@example.edu",
+     "consultationTime": "",
+     "syllabusURL": "",
+     "zoomURL": "",
+     "syllabusNote": "",
+     "components": [],
+     "cutoffs": [
+      {
+       "grade": 4.0,
+       "minimum": 0.97
+      },
+      {
+       "grade": 3.5,
+       "minimum": 0.94
+      },
+      {
+       "grade": 3.0,
+       "minimum": 0.91
+      },
+      {
+       "grade": 2.5,
+       "minimum": 0.87
+      },
+      {
+       "grade": 2.0,
+       "minimum": 0.83
+      },
+      {
+       "grade": 1.5,
+       "minimum": 0.79
+      },
+      {
+       "grade": 1.0,
+       "minimum": 0.75
+      },
+      {
+       "grade": 0.0,
+       "minimum": 0.0
+      }
+     ],
+     "slots": [
+      {
+       "weekday": 2,
+       "start": 870,
+       "end": 960,
+       "mode": "Face-to-Face",
+       "room": "C105",
+       "professor": "Lena Cruz",
+       "notes": ""
+      },
+      {
+       "weekday": 5,
+       "start": 870,
+       "end": 960,
+       "mode": "Online",
+       "room": "",
+       "professor": "Lena Cruz",
+       "notes": ""
+      }
+     ]
+    },
+    {
+     "code": "GEUSELF",
+     "aliases": "",
+     "units": 3.0,
+     "inGPA": true,
+     "grade": "3.5",
+     "status": "Provisional",
+     "instructor": "Owen Garcia",
+     "section": "X14",
+     "rooms": "Online (Tue) / D412 (Fri)",
+     "email": "owen.garcia@example.edu",
+     "consultationTime": "",
+     "syllabusURL": "",
+     "zoomURL": "",
+     "syllabusNote": "",
+     "components": [],
+     "cutoffs": [
+      {
+       "grade": 4.0,
+       "minimum": 0.97
+      },
+      {
+       "grade": 3.5,
+       "minimum": 0.94
+      },
+      {
+       "grade": 3.0,
+       "minimum": 0.91
+      },
+      {
+       "grade": 2.5,
+       "minimum": 0.87
+      },
+      {
+       "grade": 2.0,
+       "minimum": 0.83
+      },
+      {
+       "grade": 1.5,
+       "minimum": 0.79
+      },
+      {
+       "grade": 1.0,
+       "minimum": 0.75
+      },
+      {
+       "grade": 0.0,
+       "minimum": 0.0
+      }
+     ],
+     "slots": [
+      {
+       "weekday": 3,
+       "start": 555,
+       "end": 645,
+       "mode": "Online",
+       "room": "",
+       "professor": "Owen Garcia",
+       "notes": ""
+      },
+      {
+       "weekday": 6,
+       "start": 555,
+       "end": 645,
+       "mode": "Face-to-Face",
+       "room": "D412",
+       "professor": "Owen Garcia",
+       "notes": ""
+      }
+     ]
+    },
+    {
+     "code": "GEMATMW",
+     "aliases": "",
+     "units": 3.0,
+     "inGPA": true,
+     "grade": "3.5",
+     "status": "Provisional",
+     "instructor": "Iris Navarro",
+     "section": "X15",
+     "rooms": "Online (Wed) / A110 (Sat)",
+     "email": "iris.navarro@example.edu",
+     "consultationTime": "",
+     "syllabusURL": "",
+     "zoomURL": "",
+     "syllabusNote": "",
+     "components": [],
+     "cutoffs": [
+      {
+       "grade": 4.0,
+       "minimum": 0.97
+      },
+      {
+       "grade": 3.5,
+       "minimum": 0.94
+      },
+      {
+       "grade": 3.0,
+       "minimum": 0.91
+      },
+      {
+       "grade": 2.5,
+       "minimum": 0.87
+      },
+      {
+       "grade": 2.0,
+       "minimum": 0.83
+      },
+      {
+       "grade": 1.5,
+       "minimum": 0.79
+      },
+      {
+       "grade": 1.0,
+       "minimum": 0.75
+      },
+      {
+       "grade": 0.0,
+       "minimum": 0.0
+      }
+     ],
+     "slots": [
+      {
+       "weekday": 4,
+       "start": 660,
+       "end": 750,
+       "mode": "Online",
+       "room": "",
+       "professor": "Iris Navarro",
+       "notes": ""
+      },
+      {
+       "weekday": 7,
+       "start": 660,
+       "end": 750,
+       "mode": "Face-to-Face",
+       "room": "A110",
+       "professor": "Iris Navarro",
+       "notes": ""
+      }
+     ]
+    },
+    {
+     "code": "PE1CRDO",
+     "aliases": "",
+     "units": 2.0,
+     "inGPA": true,
+     "grade": "3.0",
+     "status": "Provisional",
+     "instructor": "Noel Castillo",
+     "section": "X16",
+     "rooms": "Sample Gym",
+     "email": "noel.castillo@example.edu",
+     "consultationTime": "",
+     "syllabusURL": "",
+     "zoomURL": "",
+     "syllabusNote": "",
+     "components": [],
+     "cutoffs": [
+      {
+       "grade": 4.0,
+       "minimum": 0.97
+      },
+      {
+       "grade": 3.5,
+       "minimum": 0.94
+      },
+      {
+       "grade": 3.0,
+       "minimum": 0.91
+      },
+      {
+       "grade": 2.5,
+       "minimum": 0.87
+      },
+      {
+       "grade": 2.0,
+       "minimum": 0.83
+      },
+      {
+       "grade": 1.5,
+       "minimum": 0.79
+      },
+      {
+       "grade": 1.0,
+       "minimum": 0.75
+      },
+      {
+       "grade": 0.0,
+       "minimum": 0.0
+      }
+     ],
+     "slots": [
+      {
+       "weekday": 4,
+       "start": 450,
+       "end": 570,
+       "mode": "Face-to-Face",
+       "room": "Sample Gym",
+       "professor": "Noel Castillo",
+       "notes": ""
+      }
+     ]
+    },
+    {
+     "code": "NSTPLT1",
+     "aliases": "NSTP-01",
+     "units": 3.0,
+     "inGPA": false,
+     "grade": "P",
+     "status": "Provisional",
+     "instructor": "Vera Mendoza",
+     "section": "X17",
+     "rooms": "E118",
+     "email": "vera.mendoza@example.edu",
+     "consultationTime": "",
+     "syllabusURL": "",
+     "zoomURL": "",
+     "syllabusNote": "",
+     "components": [],
+     "cutoffs": [
+      {
+       "grade": 4.0,
+       "minimum": 0.97
+      },
+      {
+       "grade": 3.5,
+       "minimum": 0.94
+      },
+      {
+       "grade": 3.0,
+       "minimum": 0.91
+      },
+      {
+       "grade": 2.5,
+       "minimum": 0.87
+      },
+      {
+       "grade": 2.0,
+       "minimum": 0.83
+      },
+      {
+       "grade": 1.5,
+       "minimum": 0.79
+      },
+      {
+       "grade": 1.0,
+       "minimum": 0.75
+      },
+      {
+       "grade": 0.0,
+       "minimum": 0.0
+      }
+     ],
+     "slots": [
+      {
+       "weekday": 7,
+       "start": 870,
+       "end": 1050,
+       "mode": "Face-to-Face",
+       "room": "E118",
+       "professor": "Vera Mendoza",
+       "notes": ""
+      }
+     ]
+    },
+    {
+     "code": "LASARE1",
+     "aliases": "",
+     "units": 0.0,
+     "inGPA": false,
+     "grade": "P",
+     "status": "Provisional",
+     "instructor": "",
+     "section": "",
+     "rooms": "",
+     "email": "",
+     "consultationTime": "",
+     "syllabusURL": "",
+     "zoomURL": "",
+     "syllabusNote": "",
+     "components": [],
+     "cutoffs": [
+      {
+       "grade": 4.0,
+       "minimum": 0.97
+      },
+      {
+       "grade": 3.5,
+       "minimum": 0.94
+      },
+      {
+       "grade": 3.0,
+       "minimum": 0.91
+      },
+      {
+       "grade": 2.5,
+       "minimum": 0.87
+      },
+      {
+       "grade": 2.0,
+       "minimum": 0.83
+      },
+      {
+       "grade": 1.5,
+       "minimum": 0.79
+      },
+      {
+       "grade": 1.0,
+       "minimum": 0.75
+      },
+      {
+       "grade": 0.0,
+       "minimum": 0.0
+      }
+     ],
+     "slots": []
+    }
+   ]
+  },
+  {
+   "code": "Y1 T3",
+   "courses": [
+    {
+     "code": "SCDATAM",
+     "aliases": "",
+     "units": 3.0,
+     "inGPA": true,
+     "grade": null,
+     "status": null,
+     "instructor": "",
+     "section": "",
+     "rooms": "",
+     "email": "",
+     "consultationTime": "",
+     "syllabusURL": "",
+     "zoomURL": "",
+     "syllabusNote": "",
+     "components": [],
+     "cutoffs": [],
+     "slots": []
+    },
+    {
+     "code": "SCPROG2",
+     "aliases": "",
+     "units": 3.0,
+     "inGPA": true,
+     "grade": null,
+     "status": null,
+     "instructor": "",
+     "section": "",
+     "rooms": "",
+     "email": "",
+     "consultationTime": "",
+     "syllabusURL": "",
+     "zoomURL": "",
+     "syllabusNote": "",
+     "components": [],
+     "cutoffs": [],
+     "slots": []
+    },
+    {
+     "code": "SCNET01",
+     "aliases": "",
+     "units": 3.0,
+     "inGPA": true,
+     "grade": null,
+     "status": null,
+     "instructor": "",
+     "section": "",
+     "rooms": "",
+     "email": "",
+     "consultationTime": "",
+     "syllabusURL": "",
+     "zoomURL": "",
+     "syllabusNote": "",
+     "components": [],
+     "cutoffs": [],
+     "slots": []
+    },
+    {
+     "code": "LBYSNT1",
+     "aliases": "",
+     "units": 1.0,
+     "inGPA": true,
+     "grade": null,
+     "status": null,
+     "instructor": "",
+     "section": "",
+     "rooms": "",
+     "email": "",
+     "consultationTime": "",
+     "syllabusURL": "",
+     "zoomURL": "",
+     "syllabusNote": "",
+     "components": [],
+     "cutoffs": [],
+     "slots": []
+    },
+    {
+     "code": "LCC..04",
+     "aliases": "",
+     "units": 3.0,
+     "inGPA": true,
+     "grade": null,
+     "status": null,
+     "instructor": "",
+     "section": "",
+     "rooms": "",
+     "email": "",
+     "consultationTime": "",
+     "syllabusURL": "",
+     "zoomURL": "",
+     "syllabusNote": "",
+     "components": [],
+     "cutoffs": [],
+     "slots": []
+    },
+    {
+     "code": "PE2FTEX",
+     "aliases": "",
+     "units": 2.0,
+     "inGPA": true,
+     "grade": null,
+     "status": null,
+     "instructor": "",
+     "section": "",
+     "rooms": "",
+     "email": "",
+     "consultationTime": "",
+     "syllabusURL": "",
+     "zoomURL": "",
+     "syllabusNote": "",
+     "components": [],
+     "cutoffs": [],
+     "slots": []
+    },
+    {
+     "code": "NSTP-02",
+     "aliases": "",
+     "units": 3.0,
+     "inGPA": false,
+     "grade": null,
+     "status": null,
+     "instructor": "",
+     "section": "",
+     "rooms": "",
+     "email": "",
+     "consultationTime": "",
+     "syllabusURL": "",
+     "zoomURL": "",
+     "syllabusNote": "",
+     "components": [],
+     "cutoffs": [],
+     "slots": []
+    },
+    {
+     "code": "SAS1000",
+     "aliases": "",
+     "units": 0.0,
+     "inGPA": false,
+     "grade": null,
+     "status": null,
+     "instructor": "",
+     "section": "",
+     "rooms": "",
+     "email": "",
+     "consultationTime": "",
+     "syllabusURL": "",
+     "zoomURL": "",
+     "syllabusNote": "",
+     "components": [],
+     "cutoffs": [],
+     "slots": []
+    }
+   ]
+  },
+  {
+   "code": "Y2 T1",
+   "courses": [
+    {
+     "code": "SCSTDEV",
+     "aliases": "",
+     "units": 3.0,
+     "inGPA": true,
+     "grade": null,
+     "status": null,
+     "instructor": "",
+     "section": "",
+     "rooms": "",
+     "email": "",
+     "consultationTime": "",
+     "syllabusURL": "",
+     "zoomURL": "",
+     "syllabusNote": "",
+     "components": [],
+     "cutoffs": [],
+     "slots": []
+    },
+    {
+     "code": "SCISECU",
+     "aliases": "",
+     "units": 3.0,
+     "inGPA": true,
+     "grade": null,
+     "status": null,
+     "instructor": "",
+     "section": "",
+     "rooms": "",
+     "email": "",
+     "consultationTime": "",
+     "syllabusURL": "",
+     "zoomURL": "",
+     "syllabusNote": "",
+     "components": [],
+     "cutoffs": [],
+     "slots": []
+    },
+    {
+     "code": "SCNET02",
+     "aliases": "",
+     "units": 3.0,
+     "inGPA": true,
+     "grade": null,
+     "status": null,
+     "instructor": "",
+     "section": "",
+     "rooms": "",
+     "email": "",
+     "consultationTime": "",
+     "syllabusURL": "",
+     "zoomURL": "",
+     "syllabusNote": "",
+     "components": [],
+     "cutoffs": [],
+     "slots": []
+    },
+    {
+     "code": "LBYSNT2",
+     "aliases": "",
+     "units": 1.0,
+     "inGPA": true,
+     "grade": null,
+     "status": null,
+     "instructor": "",
+     "section": "",
+     "rooms": "",
+     "email": "",
+     "consultationTime": "",
+     "syllabusURL": "",
+     "zoomURL": "",
+     "syllabusNote": "",
+     "components": [],
+     "cutoffs": [],
+     "slots": []
+    },
+    {
+     "code": "LCC..05",
+     "aliases": "",
+     "units": 3.0,
+     "inGPA": true,
+     "grade": null,
+     "status": null,
+     "instructor": "",
+     "section": "",
+     "rooms": "",
+     "email": "",
+     "consultationTime": "",
+     "syllabusURL": "",
+     "zoomURL": "",
+     "syllabusNote": "",
+     "components": [],
+     "cutoffs": [],
+     "slots": []
+    },
+    {
+     "code": "PETHREE",
+     "aliases": "",
+     "units": 2.0,
+     "inGPA": true,
+     "grade": null,
+     "status": null,
+     "instructor": "",
+     "section": "",
+     "rooms": "",
+     "email": "",
+     "consultationTime": "",
+     "syllabusURL": "",
+     "zoomURL": "",
+     "syllabusNote": "",
+     "components": [],
+     "cutoffs": [],
+     "slots": []
+    },
+    {
+     "code": "LCLSONE",
+     "aliases": "",
+     "units": 1.0,
+     "inGPA": false,
+     "grade": null,
+     "status": null,
+     "instructor": "",
+     "section": "",
+     "rooms": "",
+     "email": "",
+     "consultationTime": "",
+     "syllabusURL": "",
+     "zoomURL": "",
+     "syllabusNote": "",
+     "components": [],
+     "cutoffs": [],
+     "slots": []
+    }
+   ]
+  },
+  {
+   "code": "Y2 T2",
+   "courses": [
+    {
+     "code": "SCASPRG",
+     "aliases": "",
+     "units": 3.0,
+     "inGPA": true,
+     "grade": null,
+     "status": null,
+     "instructor": "",
+     "section": "",
+     "rooms": "",
+     "email": "",
+     "consultationTime": "",
+     "syllabusURL": "",
+     "zoomURL": "",
+     "syllabusNote": "",
+     "components": [],
+     "cutoffs": [],
+     "slots": []
+    },
+    {
+     "code": "SCOSADM",
+     "aliases": "",
+     "units": 3.0,
+     "inGPA": true,
+     "grade": null,
+     "status": null,
+     "instructor": "",
+     "section": "",
+     "rooms": "",
+     "email": "",
+     "consultationTime": "",
+     "syllabusURL": "",
+     "zoomURL": "",
+     "syllabusNote": "",
+     "components": [],
+     "cutoffs": [],
+     "slots": []
+    },
+    {
+     "code": "LBYOSAD",
+     "aliases": "",
+     "units": 1.0,
+     "inGPA": true,
+     "grade": null,
+     "status": null,
+     "instructor": "",
+     "section": "",
+     "rooms": "",
+     "email": "",
+     "consultationTime": "",
+     "syllabusURL": "",
+     "zoomURL": "",
+     "syllabusNote": "",
+     "components": [],
+     "cutoffs": [],
+     "slots": []
+    },
+    {
+     "code": "SCNTSEC",
+     "aliases": "",
+     "units": 3.0,
+     "inGPA": true,
+     "grade": null,
+     "status": null,
+     "instructor": "",
+     "section": "",
+     "rooms": "",
+     "email": "",
+     "consultationTime": "",
+     "syllabusURL": "",
+     "zoomURL": "",
+     "syllabusNote": "",
+     "components": [],
+     "cutoffs": [],
+     "slots": []
+    },
+    {
+     "code": "LBYNSEC",
+     "aliases": "",
+     "units": 1.0,
+     "inGPA": true,
+     "grade": null,
+     "status": null,
+     "instructor": "",
+     "section": "",
+     "rooms": "",
+     "email": "",
+     "consultationTime": "",
+     "syllabusURL": "",
+     "zoomURL": "",
+     "syllabusNote": "",
+     "components": [],
+     "cutoffs": [],
+     "slots": []
+    },
+    {
+     "code": "LCC..06",
+     "aliases": "",
+     "units": 3.0,
+     "inGPA": true,
+     "grade": null,
+     "status": null,
+     "instructor": "",
+     "section": "",
+     "rooms": "",
+     "email": "",
+     "consultationTime": "",
+     "syllabusURL": "",
+     "zoomURL": "",
+     "syllabusNote": "",
+     "components": [],
+     "cutoffs": [],
+     "slots": []
+    },
+    {
+     "code": "PEDFOUR",
+     "aliases": "",
+     "units": 2.0,
+     "inGPA": true,
+     "grade": null,
+     "status": null,
+     "instructor": "",
+     "section": "",
+     "rooms": "",
+     "email": "",
+     "consultationTime": "",
+     "syllabusURL": "",
+     "zoomURL": "",
+     "syllabusNote": "",
+     "components": [],
+     "cutoffs": [],
+     "slots": []
+    },
+    {
+     "code": "LASARE2",
+     "aliases": "",
+     "units": 0.0,
+     "inGPA": false,
+     "grade": null,
+     "status": null,
+     "instructor": "",
+     "section": "",
+     "rooms": "",
+     "email": "",
+     "consultationTime": "",
+     "syllabusURL": "",
+     "zoomURL": "",
+     "syllabusNote": "",
+     "components": [],
+     "cutoffs": [],
+     "slots": []
+    }
+   ]
+  },
+  {
+   "code": "Y2 T3",
+   "courses": [
+    {
+     "code": "SCCODAN",
+     "aliases": "",
+     "units": 3.0,
+     "inGPA": true,
+     "grade": null,
+     "status": null,
+     "instructor": "",
+     "section": "",
+     "rooms": "",
+     "email": "",
+     "consultationTime": "",
+     "syllabusURL": "",
+     "zoomURL": "",
+     "syllabusNote": "",
+     "components": [],
+     "cutoffs": [],
+     "slots": []
+    },
+    {
+     "code": "SCSWENG",
+     "aliases": "",
+     "units": 3.0,
+     "inGPA": true,
+     "grade": null,
+     "status": null,
+     "instructor": "",
+     "section": "",
+     "rooms": "",
+     "email": "",
+     "consultationTime": "",
+     "syllabusURL": "",
+     "zoomURL": "",
+     "syllabusNote": "",
+     "components": [],
+     "cutoffs": [],
+     "slots": []
+    },
+    {
+     "code": "SCDBSEC",
+     "aliases": "",
+     "units": 3.0,
+     "inGPA": true,
+     "grade": null,
+     "status": null,
+     "instructor": "",
+     "section": "",
+     "rooms": "",
+     "email": "",
+     "consultationTime": "",
+     "syllabusURL": "",
+     "zoomURL": "",
+     "syllabusNote": "",
+     "components": [],
+     "cutoffs": [],
+     "slots": []
+    },
+    {
+     "code": "LCC..07",
+     "aliases": "",
+     "units": 3.0,
+     "inGPA": true,
+     "grade": null,
+     "status": null,
+     "instructor": "",
+     "section": "",
+     "rooms": "",
+     "email": "",
+     "consultationTime": "",
+     "syllabusURL": "",
+     "zoomURL": "",
+     "syllabusNote": "",
+     "components": [],
+     "cutoffs": [],
+     "slots": []
+    },
+    {
+     "code": "LCC..08",
+     "aliases": "",
+     "units": 3.0,
+     "inGPA": true,
+     "grade": null,
+     "status": null,
+     "instructor": "",
+     "section": "",
+     "rooms": "",
+     "email": "",
+     "consultationTime": "",
+     "syllabusURL": "",
+     "zoomURL": "",
+     "syllabusNote": "",
+     "components": [],
+     "cutoffs": [],
+     "slots": []
+    },
+    {
+     "code": "SAS2000",
+     "aliases": "",
+     "units": 0.0,
+     "inGPA": false,
+     "grade": null,
+     "status": null,
+     "instructor": "",
+     "section": "",
+     "rooms": "",
+     "email": "",
+     "consultationTime": "",
+     "syllabusURL": "",
+     "zoomURL": "",
+     "syllabusNote": "",
+     "components": [],
+     "cutoffs": [],
+     "slots": []
+    }
+   ]
+  },
+  {
+   "code": "Y3 T1",
+   "courses": [
+    {
+     "code": "SCETHCK",
+     "aliases": "",
+     "units": 3.0,
+     "inGPA": true,
+     "grade": null,
+     "status": null,
+     "instructor": "",
+     "section": "",
+     "rooms": "",
+     "email": "",
+     "consultationTime": "",
+     "syllabusURL": "",
+     "zoomURL": "",
+     "syllabusNote": "",
+     "components": [],
+     "cutoffs": [],
+     "slots": []
+    },
+    {
+     "code": "LBYETHAC",
+     "aliases": "",
+     "units": 1.0,
+     "inGPA": true,
+     "grade": null,
+     "status": null,
+     "instructor": "",
+     "section": "",
+     "rooms": "",
+     "email": "",
+     "consultationTime": "",
+     "syllabusURL": "",
+     "zoomURL": "",
+     "syllabusNote": "",
+     "components": [],
+     "cutoffs": [],
+     "slots": []
+    },
+    {
+     "code": "SCSOFT1",
+     "aliases": "",
+     "units": 3.0,
+     "inGPA": true,
+     "grade": null,
+     "status": null,
+     "instructor": "",
+     "section": "",
+     "rooms": "",
+     "email": "",
+     "consultationTime": "",
+     "syllabusURL": "",
+     "zoomURL": "",
+     "syllabusNote": "",
+     "components": [],
+     "cutoffs": [],
+     "slots": []
+    },
+    {
+     "code": "SCVCCOM",
+     "aliases": "",
+     "units": 3.0,
+     "inGPA": true,
+     "grade": null,
+     "status": null,
+     "instructor": "",
+     "section": "",
+     "rooms": "",
+     "email": "",
+     "consultationTime": "",
+     "syllabusURL": "",
+     "zoomURL": "",
+     "syllabusNote": "",
+     "components": [],
+     "cutoffs": [],
+     "slots": []
+    },
+    {
+     "code": "LBYVCOM",
+     "aliases": "",
+     "units": 1.0,
+     "inGPA": true,
+     "grade": null,
+     "status": null,
+     "instructor": "",
+     "section": "",
+     "rooms": "",
+     "email": "",
+     "consultationTime": "",
+     "syllabusURL": "",
+     "zoomURL": "",
+     "syllabusNote": "",
+     "components": [],
+     "cutoffs": [],
+     "slots": []
+    },
+    {
+     "code": "LCC..09",
+     "aliases": "",
+     "units": 3.0,
+     "inGPA": true,
+     "grade": null,
+     "status": null,
+     "instructor": "",
+     "section": "",
+     "rooms": "",
+     "email": "",
+     "consultationTime": "",
+     "syllabusURL": "",
+     "zoomURL": "",
+     "syllabusNote": "",
+     "components": [],
+     "cutoffs": [],
+     "slots": []
+    }
+   ]
+  },
+  {
+   "code": "Y3 T2",
+   "courses": [
+    {
+     "code": "SCSERVM",
+     "aliases": "",
+     "units": 3.0,
+     "inGPA": true,
+     "grade": null,
+     "status": null,
+     "instructor": "",
+     "section": "",
+     "rooms": "",
+     "email": "",
+     "consultationTime": "",
+     "syllabusURL": "",
+     "zoomURL": "",
+     "syllabusNote": "",
+     "components": [],
+     "cutoffs": [],
+     "slots": []
+    },
+    {
+     "code": "SCFORE1",
+     "aliases": "",
+     "units": 3.0,
+     "inGPA": true,
+     "grade": null,
+     "status": null,
+     "instructor": "",
+     "section": "",
+     "rooms": "",
+     "email": "",
+     "consultationTime": "",
+     "syllabusURL": "",
+     "zoomURL": "",
+     "syllabusNote": "",
+     "components": [],
+     "cutoffs": [],
+     "slots": []
+    },
+    {
+     "code": "LBYFOR1",
+     "aliases": "",
+     "units": 1.0,
+     "inGPA": true,
+     "grade": null,
+     "status": null,
+     "instructor": "",
+     "section": "",
+     "rooms": "",
+     "email": "",
+     "consultationTime": "",
+     "syllabusURL": "",
+     "zoomURL": "",
+     "syllabusNote": "",
+     "components": [],
+     "cutoffs": [],
+     "slots": []
+    },
+    {
+     "code": "SCSOFT2",
+     "aliases": "",
+     "units": 3.0,
+     "inGPA": true,
+     "grade": null,
+     "status": null,
+     "instructor": "",
+     "section": "",
+     "rooms": "",
+     "email": "",
+     "consultationTime": "",
+     "syllabusURL": "",
+     "zoomURL": "",
+     "syllabusNote": "",
+     "components": [],
+     "cutoffs": [],
+     "slots": []
+    },
+    {
+     "code": "SCELEC1",
+     "aliases": "",
+     "units": 3.0,
+     "inGPA": true,
+     "grade": null,
+     "status": null,
+     "instructor": "",
+     "section": "",
+     "rooms": "",
+     "email": "",
+     "consultationTime": "",
+     "syllabusURL": "",
+     "zoomURL": "",
+     "syllabusNote": "",
+     "components": [],
+     "cutoffs": [],
+     "slots": []
+    },
+    {
+     "code": "LCC..10",
+     "aliases": "",
+     "units": 3.0,
+     "inGPA": true,
+     "grade": null,
+     "status": null,
+     "instructor": "",
+     "section": "",
+     "rooms": "",
+     "email": "",
+     "consultationTime": "",
+     "syllabusURL": "",
+     "zoomURL": "",
+     "syllabusNote": "",
+     "components": [],
+     "cutoffs": [],
+     "slots": []
+    },
+    {
+     "code": "LCLSTWO",
+     "aliases": "",
+     "units": 1.0,
+     "inGPA": false,
+     "grade": null,
+     "status": null,
+     "instructor": "",
+     "section": "",
+     "rooms": "",
+     "email": "",
+     "consultationTime": "",
+     "syllabusURL": "",
+     "zoomURL": "",
+     "syllabusNote": "",
+     "components": [],
+     "cutoffs": [],
+     "slots": []
+    },
+    {
+     "code": "LASARE3",
+     "aliases": "",
+     "units": 0.0,
+     "inGPA": false,
+     "grade": null,
+     "status": null,
+     "instructor": "",
+     "section": "",
+     "rooms": "",
+     "email": "",
+     "consultationTime": "",
+     "syllabusURL": "",
+     "zoomURL": "",
+     "syllabusNote": "",
+     "components": [],
+     "cutoffs": [],
+     "slots": []
+    }
+   ]
+  },
+  {
+   "code": "Y3 T3",
+   "courses": [
+    {
+     "code": "SCFORE2",
+     "aliases": "",
+     "units": 3.0,
+     "inGPA": true,
+     "grade": null,
+     "status": null,
+     "instructor": "",
+     "section": "",
+     "rooms": "",
+     "email": "",
+     "consultationTime": "",
+     "syllabusURL": "",
+     "zoomURL": "",
+     "syllabusNote": "",
+     "components": [],
+     "cutoffs": [],
+     "slots": []
+    },
+    {
+     "code": "LBYFOR2",
+     "aliases": "",
+     "units": 1.0,
+     "inGPA": true,
+     "grade": null,
+     "status": null,
+     "instructor": "",
+     "section": "",
+     "rooms": "",
+     "email": "",
+     "consultationTime": "",
+     "syllabusURL": "",
+     "zoomURL": "",
+     "syllabusNote": "",
+     "components": [],
+     "cutoffs": [],
+     "slots": []
+    },
+    {
+     "code": "SCELEC2",
+     "aliases": "",
+     "units": 3.0,
+     "inGPA": true,
+     "grade": null,
+     "status": null,
+     "instructor": "",
+     "section": "",
+     "rooms": "",
+     "email": "",
+     "consultationTime": "",
+     "syllabusURL": "",
+     "zoomURL": "",
+     "syllabusNote": "",
+     "components": [],
+     "cutoffs": [],
+     "slots": []
+    },
+    {
+     "code": "SCRESME",
+     "aliases": "",
+     "units": 3.0,
+     "inGPA": true,
+     "grade": null,
+     "status": null,
+     "instructor": "",
+     "section": "",
+     "rooms": "",
+     "email": "",
+     "consultationTime": "",
+     "syllabusURL": "",
+     "zoomURL": "",
+     "syllabusNote": "",
+     "components": [],
+     "cutoffs": [],
+     "slots": []
+    },
+    {
+     "code": "LCC..11",
+     "aliases": "",
+     "units": 3.0,
+     "inGPA": true,
+     "grade": null,
+     "status": null,
+     "instructor": "",
+     "section": "",
+     "rooms": "",
+     "email": "",
+     "consultationTime": "",
+     "syllabusURL": "",
+     "zoomURL": "",
+     "syllabusNote": "",
+     "components": [],
+     "cutoffs": [],
+     "slots": []
+    },
+    {
+     "code": "LCC..12",
+     "aliases": "",
+     "units": 3.0,
+     "inGPA": true,
+     "grade": null,
+     "status": null,
+     "instructor": "",
+     "section": "",
+     "rooms": "",
+     "email": "",
+     "consultationTime": "",
+     "syllabusURL": "",
+     "zoomURL": "",
+     "syllabusNote": "",
+     "components": [],
+     "cutoffs": [],
+     "slots": []
+    },
+    {
+     "code": "SAS3000",
+     "aliases": "",
+     "units": 0.0,
+     "inGPA": false,
+     "grade": null,
+     "status": null,
+     "instructor": "",
+     "section": "",
+     "rooms": "",
+     "email": "",
+     "consultationTime": "",
+     "syllabusURL": "",
+     "zoomURL": "",
+     "syllabusNote": "",
+     "components": [],
+     "cutoffs": [],
+     "slots": []
+    }
+   ]
+  },
+  {
+   "code": "Y4 T1",
+   "courses": [
+    {
+     "code": "SCSECMN",
+     "aliases": "",
+     "units": 3.0,
+     "inGPA": true,
+     "grade": null,
+     "status": null,
+     "instructor": "",
+     "section": "",
+     "rooms": "",
+     "email": "",
+     "consultationTime": "",
+     "syllabusURL": "",
+     "zoomURL": "",
+     "syllabusNote": "",
+     "components": [],
+     "cutoffs": [],
+     "slots": []
+    },
+    {
+     "code": "SCELEC3",
+     "aliases": "",
+     "units": 3.0,
+     "inGPA": true,
+     "grade": null,
+     "status": null,
+     "instructor": "",
+     "section": "",
+     "rooms": "",
+     "email": "",
+     "consultationTime": "",
+     "syllabusURL": "",
+     "zoomURL": "",
+     "syllabusNote": "",
+     "components": [],
+     "cutoffs": [],
+     "slots": []
+    },
+    {
+     "code": "THSSEC1",
+     "aliases": "",
+     "units": 2.0,
+     "inGPA": true,
+     "grade": null,
+     "status": null,
+     "instructor": "",
+     "section": "",
+     "rooms": "",
+     "email": "",
+     "consultationTime": "",
+     "syllabusURL": "",
+     "zoomURL": "",
+     "syllabusNote": "",
+     "components": [],
+     "cutoffs": [],
+     "slots": []
+    },
+    {
+     "code": "LCC..13",
+     "aliases": "",
+     "units": 3.0,
+     "inGPA": true,
+     "grade": null,
+     "status": null,
+     "instructor": "",
+     "section": "",
+     "rooms": "",
+     "email": "",
+     "consultationTime": "",
+     "syllabusURL": "",
+     "zoomURL": "",
+     "syllabusNote": "",
+     "components": [],
+     "cutoffs": [],
+     "slots": []
+    },
+    {
+     "code": "LCC..14",
+     "aliases": "",
+     "units": 3.0,
+     "inGPA": true,
+     "grade": null,
+     "status": null,
+     "instructor": "",
+     "section": "",
+     "rooms": "",
+     "email": "",
+     "consultationTime": "",
+     "syllabusURL": "",
+     "zoomURL": "",
+     "syllabusNote": "",
+     "components": [],
+     "cutoffs": [],
+     "slots": []
+    }
+   ]
+  },
+  {
+   "code": "Y4 T2",
+   "courses": [
+    {
+     "code": "CCINOV8",
+     "aliases": "",
+     "units": 3.0,
+     "inGPA": true,
+     "grade": null,
+     "status": null,
+     "instructor": "",
+     "section": "",
+     "rooms": "",
+     "email": "",
+     "consultationTime": "",
+     "syllabusURL": "",
+     "zoomURL": "",
+     "syllabusNote": "",
+     "components": [],
+     "cutoffs": [],
+     "slots": []
+    },
+    {
+     "code": "SCETLAW",
+     "aliases": "",
+     "units": 3.0,
+     "inGPA": true,
+     "grade": null,
+     "status": null,
+     "instructor": "",
+     "section": "",
+     "rooms": "",
+     "email": "",
+     "consultationTime": "",
+     "syllabusURL": "",
+     "zoomURL": "",
+     "syllabusNote": "",
+     "components": [],
+     "cutoffs": [],
+     "slots": []
+    },
+    {
+     "code": "SCELEC4",
+     "aliases": "",
+     "units": 3.0,
+     "inGPA": true,
+     "grade": null,
+     "status": null,
+     "instructor": "",
+     "section": "",
+     "rooms": "",
+     "email": "",
+     "consultationTime": "",
+     "syllabusURL": "",
+     "zoomURL": "",
+     "syllabusNote": "",
+     "components": [],
+     "cutoffs": [],
+     "slots": []
+    },
+    {
+     "code": "THSSEC2",
+     "aliases": "",
+     "units": 2.0,
+     "inGPA": true,
+     "grade": null,
+     "status": null,
+     "instructor": "",
+     "section": "",
+     "rooms": "",
+     "email": "",
+     "consultationTime": "",
+     "syllabusURL": "",
+     "zoomURL": "",
+     "syllabusNote": "",
+     "components": [],
+     "cutoffs": [],
+     "slots": []
+    },
+    {
+     "code": "LCC..15",
+     "aliases": "",
+     "units": 3.0,
+     "inGPA": true,
+     "grade": null,
+     "status": null,
+     "instructor": "",
+     "section": "",
+     "rooms": "",
+     "email": "",
+     "consultationTime": "",
+     "syllabusURL": "",
+     "zoomURL": "",
+     "syllabusNote": "",
+     "components": [],
+     "cutoffs": [],
+     "slots": []
+    },
+    {
+     "code": "LCLSTRI",
+     "aliases": "",
+     "units": 1.0,
+     "inGPA": false,
+     "grade": null,
+     "status": null,
+     "instructor": "",
+     "section": "",
+     "rooms": "",
+     "email": "",
+     "consultationTime": "",
+     "syllabusURL": "",
+     "zoomURL": "",
+     "syllabusNote": "",
+     "components": [],
+     "cutoffs": [],
+     "slots": []
+    }
+   ]
+  },
+  {
+   "code": "Y4 T3",
+   "courses": [
+    {
+     "code": "PRCTSEC",
+     "aliases": "",
+     "units": 3.0,
+     "inGPA": true,
+     "grade": null,
+     "status": null,
+     "instructor": "",
+     "section": "",
+     "rooms": "",
+     "email": "",
+     "consultationTime": "",
+     "syllabusURL": "",
+     "zoomURL": "",
+     "syllabusNote": "",
+     "components": [],
+     "cutoffs": [],
+     "slots": []
+    }
+   ]
+  }
+ ]
+}

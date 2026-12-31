@@ -1,0 +1,6 @@
+// Used by every target. Your own bundle ID and team go in Local.xcconfig, which Git ignores:
+// copy Local.xcconfig.example to Local.xcconfig and fill it in. The simulator works without it.
+APP_BUNDLE_ID = com.example.gradario
+DEVELOPMENT_TEAM =
+
+#include? "Local.xcconfig"

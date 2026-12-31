@@ -1,0 +1,9 @@
+// To run the app on an iPhone:
+// 1. Copy this file to Config/Local.xcconfig. Git ignores the copy.
+// 2. Replace both values below with your own.
+//    APP_BUNDLE_ID: any reverse-domain name nobody else uses. Choose it once: with another ID,
+//    iOS installs a second, empty app and your data stays in the first one.
+//    DEVELOPMENT_TEAM: your 10-character Team ID. A free Apple account works. If you can't find it, pick your team once under
+//    Signing & Capabilities in Xcode, copy the ID from the change to project.pbxproj, then undo that change.
+APP_BUNDLE_ID = com.yourname.gradario
+DEVELOPMENT_TEAM = ABCDE12345

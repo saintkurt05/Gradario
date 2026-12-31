@@ -1,0 +1,24 @@
+# Personal data
+/Sources/Data/seed.personal.json
+/Phone Backups/
+*.store*
+*.xlsx
+Gradario*.json
+
+# Signing
+/Config/Local.xcconfig
+*.mobileprovision
+*.p12
+*.cer
+*.ipa
+
+# Build output
+build/
+DerivedData/
+*.xcresult
+xcuserdata/
+
+# This Mac only
+.DS_Store
+CLAUDE.local.md
+.claude/settings.local.json
